@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Exclude data and generated outputs
+data/
+outputs/
+
+# Common temp/log
+*.log
+.DS_Store
